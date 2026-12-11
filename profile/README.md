@@ -4,7 +4,7 @@
 
 Its advertised features include multi-currency fiat and crypto wallets, peer-to-peer transfers, merchant checkout, bill payments, international remittances, virtual cards, and QR-code payments. It also offers separate portals for users, merchants, agents, staff, and admins, plus payment-gateway integrations, a REST API, and a WooCommerce plugin.
 
-<img width="590" height="300" alt="DigiKash - Complete Payment Gateway   Crypto Digital Wallet" src="https://github.com/user-attachments/assets/8995dfc6-3ea5-4769-b217-116781377256" />
+<img width="590" height="300" alt="DigiKash - Complete Payment Gateway   Crypto Digital Wallet" src="https://github.com/user-attachments/assets/b94bee45-4be0-4892-bf2c-665a242c8366" />
 
 **DigiKash** is intended as an all-in-one foundation for launching or managing a digital wallet and payment business. Features and integrations can vary by version, so check the product documentation before purchase.
 
